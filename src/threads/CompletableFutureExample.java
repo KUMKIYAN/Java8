@@ -1,3 +1,5 @@
+package threads;
+
 import java.util.concurrent.CompletableFuture;
 
 public class CompletableFutureExample {

@@ -44,6 +44,6 @@ public class BracketMatching {
     }
 
     public static void main(String[] args) {
-        System.out.println(isValid("(abc[k]{}"));
+        System.out.println(isValid("(abc[k]{})"));
     }
 }

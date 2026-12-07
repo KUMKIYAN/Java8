@@ -11,8 +11,8 @@ Array and String problems
 8. Find the longest substring without repeating characters. - Done
    Medium
    Collections and problem solving
-9. Find the top three highest-frequency elements.
-10. Find all pairs whose sum equals a target.
+9. Find the top three highest-frequency elements. - Done
+10. Find all pairs whose sum equals a target. - Done
 11. Find the longest consecutive sequence in an array.
 12. Find the first repeated element.
 13. Sort employees by salary using Java Streams.
