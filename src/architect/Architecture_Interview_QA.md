@@ -48,22 +48,22 @@ Step 5 — Testing:
 → SonarQube analysis ✅ -Defects and code smells
 
 Step 6 — Code Review:
+→ Demo ✅
 → check requirements met ✅
 → check performance (N+1, indexes) ✅
 → check security (no hardcoded creds) ✅
 → check design patterns ✅
-→ Demo ✅
 
 Step 7 — CI/CD:
+→ test → sonar → build → deploy ✅
 → Jenkins pipeline ✅
-→ build → test → sonar → deploy ✅
 → Blue-Green deployment ✅
 → zero downtime ✅
 
 Step 8 — Monitoring:
 → health endpoints ✅
 → metrics dashboards ✅
-→ CloudWatch + Splunk alerts ✅
+→ CloudWatch + X-Ray alerts ✅
 → PagerDuty on-call ✅
 ```
 
